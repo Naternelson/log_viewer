@@ -1,0 +1,28 @@
+{
+    "name": "cli",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "bin": {
+        "ion": "./dist/index.js"
+    },
+    "scripts": {
+        "build": "tsc",
+        "cli": "node dist/index.js"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "packageManager": "pnpm@10.24.0",
+    "dependencies": {
+        "dotenv": "^17.2.3",
+        "ssh2": "^1.17.0",
+        "yargs": "^18.0.0"
+    },
+    "devDependencies": {
+        "@types/node": "^24.10.1",
+        "@types/yargs": "^17.0.35",
+        "ts-node": "^10.9.2",
+        "typescript": "^5.9.3"
+    }
+}
