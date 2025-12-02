@@ -10,9 +10,18 @@ export class SyssuportClient {
 
     #client = new Client();
     #queue: (() => void)[] = [];
-
+    #onReadyQueue: (() => void)[] = [];
     constructor() {
-        dotenv.config();
+        this.#client.on("ready", () => {
+            this.#ready = true;
+            this.#drainReady();
+            this.#drain();
+        });
+    }
+    connect() {
+        dotenv.config({
+            quiet: true,
+        });
         const host = process.env.SSH_HOST!;
         const user = process.env.SSH_USER!;
         const keyPath = process.env.SSH_KEY_PATH!;
@@ -20,23 +29,24 @@ export class SyssuportClient {
         if (![host, user, keyPath].every(Boolean) || !fs.existsSync(keyPath)) {
             throw new Error("Environment is not setup for SSH commands");
         }
-
-        this.#client.on("ready", () => {
-            this.#ready = true;
-            this.#drain();
-        });
-
         this.#client.connect({
             host,
             privateKey: fs.readFileSync(keyPath),
             username: user,
         });
     }
-
+    onReady(fn: () => void) {
+        this.#onReadyQueue.push(fn);
+    }
     #drain() {
         if (!this.ready) return;
         const q = this.#queue;
         this.#queue = [];
+        q.forEach((fn) => fn());
+    }
+    #drainReady() {
+        const q = this.#onReadyQueue;
+        this.#onReadyQueue = [];
         q.forEach((fn) => fn());
     }
 
