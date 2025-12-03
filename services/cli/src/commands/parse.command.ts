@@ -76,22 +76,26 @@ export const parseCommand: CommandModule<unknown, ParseFilesArgs> = {
             }
 
             const records: any[] = [];
-
-            // Process logs one by one (simplest, safest to start)
+            // await getRawList(client, logs, groups);
+            // return;
             for (const log of logs) {
-                const record: any = {
-                    ...log.toJSON(),
-                };
+                const record: any = {};
+                console.log(`Parsing ${log.filename}`);
+                const fileStart = Date.now();
 
                 for (const g of groups) {
                     const key = IonLogGroups[g]?.key;
                     if (!key) continue;
 
                     const cmd = `IonParser -l None -m GetGroup -s Console --groupName ${key} -- ${log.filepath}`;
+                    const start = Date.now();
                     const raw = await client.execute(cmd); // <- WAIT for each command
-
+                    console.log(`   [${g}] took ${Date.now() - start}ms`);
                     try {
                         const data = JSON.parse(raw);
+                        if (g === "logFileMetadata") {
+                            log.parseMetadata(data);
+                        }
                         record[g] = data;
                     } catch (e) {
                         console.error(
@@ -100,11 +104,14 @@ export const parseCommand: CommandModule<unknown, ParseFilesArgs> = {
                         );
                     }
                 }
-
+                console.log(`Finished ${log.filename} in ${Date.now() - fileStart}ms`);
                 records.push(record);
             }
 
-            console.dir(records, { depth: null });
+            console.dir(
+                logs.map((log) => log.toJSON()),
+                { depth: null }
+            );
         } catch (err) {
             console.error((err as Error).message);
             process.exitCode = 1;
@@ -113,3 +120,58 @@ export const parseCommand: CommandModule<unknown, ParseFilesArgs> = {
         }
     },
 };
+
+async function getRawList(client: SyssuportClient, logs: FileModel[], groups: IonLogGroupName[]) {
+    if (!logs.length) {
+        console.log("No files found for that bot in the given time window");
+        return;
+    }
+
+    // resultsByGroup["logFileMetadata"] = [...objects...]
+    const resultsByGroup: Record<IonLogGroupName, any[]> = {} as any;
+
+    // Build the file list once
+    const fileList = logs.map((log) => log.filepath).join(" ");
+
+    for (const g of groups) {
+        const meta = IonLogGroups[g];
+        const key = meta?.key;
+        if (!key) {
+            console.warn(`Unknown or unmapped group "${g}", skipping.`);
+            continue;
+        }
+
+        const cmd = `IonParser -l None -m GetGroup -s Console --groupName ${key} -- ${fileList}`;
+        const raw = await client.execute(cmd);
+
+        const trimmed = raw.trim();
+        if (!trimmed) {
+            resultsByGroup[g] = [];
+            continue;
+        }
+
+        const fixed = `[${trimmed.replace(/\]\s*\[/g, "],[")}]`;
+        const parsed = JSON.parse(fixed);
+
+        const flat = Array.isArray(parsed) ? parsed.flat() : parsed;
+        resultsByGroup[g] = flat;
+    }
+
+    console.dir(resultsByGroup, { depth: null });
+    return resultsByGroup;
+}
+
+async function mapWithConcurrency<T, R>(items: T[], limit: number, fn: (item: T, index: number) => Promise<R>) {
+    const results: R[] = new Array(items.length);
+    let index = 0;
+    async function worker() {
+        while (true) {
+            const i = index++;
+            if (i >= items.length) return;
+            results[i] = await fn(items[i], i);
+        }
+    }
+    const workers = Array.from({ length: Math.min(limit, items.length) }, () => worker());
+    await Promise.all(workers);
+    return results;
+}

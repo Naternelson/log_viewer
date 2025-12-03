@@ -1,0 +1,841 @@
+[
+  {
+    "source": "sDiagnosticMessage",
+    "timestamp": 992379.1144251251,
+    "data": {
+      "timestamp_s": 1764747030.786,
+      "guid": "00010001-00006842-0000692f-e7160000",
+      "botId": 26690,
+      "vin": "09D240726690",
+      "severity": "INFO",
+      "swVersion": "3.138.0",
+      "cfgHash": "7d630fb418748097",
+      "hierarchy": {
+        "subSystem": "SF"
+      },
+      "event": "codePlateRead",
+      "actions": [
+        1051854
+      ],
+      "actionGuids": [
+        "00010001-00006842-0000692f-e7130004"
+      ],
+      "location": {
+        "level": 3,
+        "x": 1030.10205078125,
+        "y": -3.2708404064178467,
+        "yaw": -1.5707963705062866
+      },
+      "velocity": {
+        "linear": -0.0012477379059419036,
+        "rotational": 0
+      },
+      "details": {
+        "actionEcode": 2611,
+        "codePlateId": 0
+      },
+      "caseHandlingPosition": {
+        "extension_mm": 0,
+        "lift_mm": 0
+      }
+    }
+  },
+  {
+    "source": "sDiagnosticMessage",
+    "timestamp": 992380.3167721251,
+    "data": {
+      "timestamp_s": 1764747031.487,
+      "guid": "00010001-00006842-0000692f-e7170000",
+      "botId": 26690,
+      "vin": "09D240726690",
+      "severity": "ERROR",
+      "swVersion": "3.138.0",
+      "cfgHash": "7d630fb418748097",
+      "hierarchy": {
+        "subSystem": "SY"
+      },
+      "event": "actionComplete",
+      "subEvent": "READ_LOCATION_ID",
+      "actions": [
+        1051854
+      ],
+      "actionGuids": [
+        "00010001-00006842-0000692f-e7130004"
+      ],
+      "location": {
+        "level": 3,
+        "x": 1030.10205078125,
+        "y": -3.122936487197876,
+        "yaw": -1.5707963705062866
+      },
+      "velocity": {
+        "linear": -0.010196231305599213,
+        "rotational": 0
+      },
+      "details": {
+        "actionDuration": 3.44791841506958,
+        "actionEcode": 2611
+      },
+      "caseHandlingPosition": {
+        "extension_mm": 0,
+        "lift_mm": 0
+      }
+    }
+  },
+  {
+    "source": "sDiagnosticMessage",
+    "timestamp": 992380.413316125,
+    "data": {
+      "timestamp_s": 1764747031.636,
+      "guid": "00010001-00006842-0000692f-e7170003",
+      "botId": 26690,
+      "vin": "09D240726690",
+      "severity": "INFO",
+      "swVersion": "3.138.0",
+      "cfgHash": "7d630fb418748097",
+      "hierarchy": {
+        "subSystem": "PW"
+      },
+      "event": "charger",
+      "subEvent": "chargingComplete",
+      "actions": [
+        1051854
+      ],
+      "actionGuids": [
+        "00010001-00006842-0000692f-e7130004"
+      ],
+      "location": {
+        "level": 3,
+        "x": 1030.10205078125,
+        "y": -3.1228768825531006,
+        "yaw": -1.5707963705062866
+      },
+      "velocity": {
+        "linear": 0.0015070608351379633,
+        "rotational": 0
+      },
+      "details": {
+        "chargingDuration_s": 0.1005258783698082,
+        "finalCharge_mV": 46597.16015625,
+        "initialCharge_mV": 46597.16015625
+      },
+      "caseHandlingPosition": {
+        "extension_mm": 0,
+        "lift_mm": 0
+      }
+    }
+  },
+  {
+    "source": "sDiagnosticMessage",
+    "timestamp": 992381.163105375,
+    "data": {
+      "timestamp_s": 1764747032.287,
+      "guid": "00010001-00006842-0000692f-e7180000",
+      "botId": 26690,
+      "vin": "09D240726690",
+      "severity": "INFO",
+      "swVersion": "3.138.0",
+      "cfgHash": "7d630fb418748097",
+      "hierarchy": {
+        "subSystem": "PW"
+      },
+      "event": "charger",
+      "subEvent": "chargingComplete",
+      "actions": [
+        1051855
+      ],
+      "actionGuids": [
+        "00010001-00006842-0000692f-e7170002"
+      ],
+      "location": {
+        "level": 3,
+        "x": 1030.10205078125,
+        "y": -3.0731632709503174,
+        "yaw": -1.5707963705062866
+      },
+      "velocity": {
+        "linear": -0.006491615902632475,
+        "rotational": 0
+      },
+      "details": {
+        "chargingDuration_s": 0.7005165219306946,
+        "finalCharge_mV": 46692.0625,
+        "initialCharge_mV": 46597.16015625
+      },
+      "caseHandlingPosition": {
+        "extension_mm": 0,
+        "lift_mm": 0
+      }
+    }
+  },
+  {
+    "source": "sDiagnosticMessage",
+    "timestamp": 992382.6637365001,
+    "data": {
+      "timestamp_s": 1764747034.336,
+      "guid": "00010001-00006842-0000692f-e71a0000",
+      "botId": 26690,
+      "vin": "09D240726690",
+      "severity": "INFO",
+      "swVersion": "3.138.0",
+      "cfgHash": "7d630fb418748097",
+      "hierarchy": {
+        "subSystem": "SF"
+      },
+      "event": "codePlateRead",
+      "actions": [
+        1051855
+      ],
+      "actionGuids": [
+        "00010001-00006842-0000692f-e7170002"
+      ],
+      "location": {
+        "level": 3,
+        "x": 1030.10205078125,
+        "y": -3.2704787254333496,
+        "yaw": -1.5707963705062866
+      },
+      "velocity": {
+        "linear": 0.002259202068671584,
+        "rotational": 0
+      },
+      "details": {
+        "actionEcode": 2611,
+        "codePlateId": 0
+      },
+      "caseHandlingPosition": {
+        "extension_mm": 0,
+        "lift_mm": 0
+      }
+    }
+  },
+  {
+    "source": "sDiagnosticMessage",
+    "timestamp": 992383.864781875,
+    "data": {
+      "timestamp_s": 1764747035.037,
+      "guid": "00010001-00006842-0000692f-e71b0000",
+      "botId": 26690,
+      "vin": "09D240726690",
+      "severity": "ERROR",
+      "swVersion": "3.138.0",
+      "cfgHash": "7d630fb418748097",
+      "hierarchy": {
+        "subSystem": "SY"
+      },
+      "event": "actionComplete",
+      "subEvent": "READ_LOCATION_ID",
+      "actions": [
+        1051855
+      ],
+      "actionGuids": [
+        "00010001-00006842-0000692f-e7170002"
+      ],
+      "location": {
+        "level": 3,
+        "x": 1030.10205078125,
+        "y": -3.1230828762054443,
+        "yaw": -1.5707963705062866
+      },
+      "velocity": {
+        "linear": -0.009806684218347073,
+        "rotational": 0
+      },
+      "details": {
+        "actionDuration": 3.3423471450805664,
+        "actionEcode": 2611
+      },
+      "caseHandlingPosition": {
+        "extension_mm": 0,
+        "lift_mm": 0
+      }
+    }
+  },
+  {
+    "source": "sDiagnosticMessage",
+    "timestamp": 992383.9630077501,
+    "data": {
+      "timestamp_s": 1764747035.586,
+      "guid": "00010001-00006842-0000692f-e71b0003",
+      "botId": 26690,
+      "vin": "09D240726690",
+      "severity": "INFO",
+      "swVersion": "3.138.0",
+      "cfgHash": "7d630fb418748097",
+      "hierarchy": {
+        "subSystem": "PW"
+      },
+      "event": "charger",
+      "subEvent": "chargingComplete",
+      "actions": [
+        1051855
+      ],
+      "actionGuids": [
+        "00010001-00006842-0000692f-e7170002"
+      ],
+      "location": {
+        "level": 3,
+        "x": 1030.10205078125,
+        "y": -3.12286639213562,
+        "yaw": -1.5707963705062866
+      },
+      "velocity": {
+        "linear": -0.0025679769460111856,
+        "rotational": 0
+      },
+      "details": {
+        "chargingDuration_s": 0.10035762190818787,
+        "finalCharge_mV": 46597.16015625,
+        "initialCharge_mV": 46573.43359375
+      },
+      "caseHandlingPosition": {
+        "extension_mm": 0,
+        "lift_mm": 0
+      }
+    }
+  },
+  {
+    "source": "sDiagnosticMessage",
+    "timestamp": 992385.163727125,
+    "data": {
+      "timestamp_s": 1764747036.337,
+      "guid": "00010001-00006842-0000692f-e71c0000",
+      "botId": 26690,
+      "vin": "09D240726690",
+      "severity": "INFO",
+      "swVersion": "3.138.0",
+      "cfgHash": "7d630fb418748097",
+      "hierarchy": {
+        "subSystem": "PW"
+      },
+      "event": "charger",
+      "subEvent": "chargingComplete",
+      "actions": [
+        1051856
+      ],
+      "actionGuids": [
+        "00010001-00006842-0000692f-e71b0002"
+      ],
+      "location": {
+        "level": 3,
+        "x": 1030.10205078125,
+        "y": -3.0729215145111084,
+        "yaw": -1.5707963705062866
+      },
+      "velocity": {
+        "linear": -1.4737158835487207E-06,
+        "rotational": 0
+      },
+      "details": {
+        "chargingDuration_s": 1.1511404514312744,
+        "finalCharge_mV": 46597.16015625,
+        "initialCharge_mV": 46573.43359375
+      },
+      "caseHandlingPosition": {
+        "extension_mm": 0,
+        "lift_mm": 0
+      }
+    }
+  },
+  {
+    "source": "sDiagnosticMessage",
+    "timestamp": 992386.7130406251,
+    "data": {
+      "timestamp_s": 1764747038.385,
+      "guid": "00010001-00006842-0000692f-e71e0000",
+      "botId": 26690,
+      "vin": "09D240726690",
+      "severity": "INFO",
+      "swVersion": "3.138.0",
+      "cfgHash": "7d630fb418748097",
+      "hierarchy": {
+        "subSystem": "SF"
+      },
+      "event": "codePlateRead",
+      "actions": [
+        1051856
+      ],
+      "actionGuids": [
+        "00010001-00006842-0000692f-e71b0002"
+      ],
+      "location": {
+        "level": 3,
+        "x": 1030.10205078125,
+        "y": -3.270630121231079,
+        "yaw": -1.5707963705062866
+      },
+      "velocity": {
+        "linear": 0.0031176512129604816,
+        "rotational": 0
+      },
+      "details": {
+        "actionEcode": 2611,
+        "codePlateId": 0
+      },
+      "caseHandlingPosition": {
+        "extension_mm": 0,
+        "lift_mm": 0
+      }
+    }
+  },
+  {
+    "source": "sDiagnosticMessage",
+    "timestamp": 992388.0172685,
+    "data": {
+      "timestamp_s": 1764747039.185,
+      "guid": "00010001-00006842-0000692f-e71f0000",
+      "botId": 26690,
+      "vin": "09D240726690",
+      "severity": "ERROR",
+      "swVersion": "3.138.0",
+      "cfgHash": "7d630fb418748097",
+      "hierarchy": {
+        "subSystem": "SY"
+      },
+      "event": "actionComplete",
+      "subEvent": "READ_LOCATION_ID",
+      "actions": [
+        1051856
+      ],
+      "actionGuids": [
+        "00010001-00006842-0000692f-e71b0002"
+      ],
+      "location": {
+        "level": 3,
+        "x": 1030.10205078125,
+        "y": -3.122767925262451,
+        "yaw": -1.5707963705062866
+      },
+      "velocity": {
+        "linear": 0.00011506934970384464,
+        "rotational": 0
+      },
+      "details": {
+        "actionDuration": 3.546034574508667,
+        "actionEcode": 2611
+      },
+      "caseHandlingPosition": {
+        "extension_mm": 0,
+        "lift_mm": 0
+      }
+    }
+  },
+  {
+    "source": "sDiagnosticMessage",
+    "timestamp": 992388.0633243751,
+    "data": {
+      "timestamp_s": 1764747039.635,
+      "guid": "00010001-00006842-0000692f-e71f0003",
+      "botId": 26690,
+      "vin": "09D240726690",
+      "severity": "INFO",
+      "swVersion": "3.138.0",
+      "cfgHash": "7d630fb418748097",
+      "hierarchy": {
+        "subSystem": "PW"
+      },
+      "event": "charger",
+      "subEvent": "chargingComplete",
+      "actions": [
+        1051856
+      ],
+      "actionGuids": [
+        "00010001-00006842-0000692f-e71b0002"
+      ],
+      "location": {
+        "level": 3,
+        "x": 1030.10205078125,
+        "y": -3.1228249073028564,
+        "yaw": -1.5707963705062866
+      },
+      "velocity": {
+        "linear": 0.0029148750472813845,
+        "rotational": 0
+      },
+      "details": {
+        "chargingDuration_s": 0.05049150064587593,
+        "finalCharge_mV": 46597.16015625,
+        "initialCharge_mV": 46597.16015625
+      },
+      "caseHandlingPosition": {
+        "extension_mm": 0,
+        "lift_mm": 0
+      }
+    }
+  },
+  {
+    "source": "sDiagnosticMessage",
+    "timestamp": 992389.2126741251,
+    "data": {
+      "timestamp_s": 1764747040.386,
+      "guid": "00010001-00006842-0000692f-e7200000",
+      "botId": 26690,
+      "vin": "09D240726690",
+      "severity": "INFO",
+      "swVersion": "3.138.0",
+      "cfgHash": "7d630fb418748097",
+      "hierarchy": {
+        "subSystem": "PW"
+      },
+      "event": "charger",
+      "subEvent": "chargingComplete",
+      "actions": [
+        1051857
+      ],
+      "actionGuids": [
+        "00010001-00006842-0000692f-e71f0002"
+      ],
+      "location": {
+        "level": 3,
+        "x": 1030.10205078125,
+        "y": -3.072812795639038,
+        "yaw": -1.5707963705062866
+      },
+      "velocity": {
+        "linear": -0.00021134765120223165,
+        "rotational": 0
+      },
+      "details": {
+        "chargingDuration_s": 1.0991169214248657,
+        "finalCharge_mV": 46597.16015625,
+        "initialCharge_mV": 46644.609375
+      },
+      "caseHandlingPosition": {
+        "extension_mm": 0,
+        "lift_mm": 0
+      }
+    }
+  },
+  {
+    "source": "sDiagnosticMessage",
+    "timestamp": 992390.7644022501,
+    "data": {
+      "timestamp_s": 1764747042.435,
+      "guid": "00010001-00006842-0000692f-e7220000",
+      "botId": 26690,
+      "vin": "09D240726690",
+      "severity": "INFO",
+      "swVersion": "3.138.0",
+      "cfgHash": "7d630fb418748097",
+      "hierarchy": {
+        "subSystem": "SF"
+      },
+      "event": "codePlateRead",
+      "actions": [
+        1051857
+      ],
+      "actionGuids": [
+        "00010001-00006842-0000692f-e71f0002"
+      ],
+      "location": {
+        "level": 3,
+        "x": 1030.10205078125,
+        "y": -3.2710938453674316,
+        "yaw": -1.5707963705062866
+      },
+      "velocity": {
+        "linear": -0.0011604963801801205,
+        "rotational": 0
+      },
+      "details": {
+        "actionEcode": 2611,
+        "codePlateId": 0
+      },
+      "caseHandlingPosition": {
+        "extension_mm": 0,
+        "lift_mm": 0
+      }
+    }
+  },
+  {
+    "source": "sDiagnosticMessage",
+    "timestamp": 992391.962842875,
+    "data": {
+      "timestamp_s": 1764747043.087,
+      "guid": "00010001-00006842-0000692f-e7230000",
+      "botId": 26690,
+      "vin": "09D240726690",
+      "severity": "INFO",
+      "swVersion": "3.138.0",
+      "cfgHash": "7d630fb418748097",
+      "hierarchy": {
+        "subSystem": "PW"
+      },
+      "event": "charger",
+      "subEvent": "chargingComplete",
+      "actions": [
+        1051857
+      ],
+      "actionGuids": [
+        "00010001-00006842-0000692f-e71f0002"
+      ],
+      "location": {
+        "level": 3,
+        "x": 1030.10205078125,
+        "y": -3.1236603260040283,
+        "yaw": -1.5707963705062866
+      },
+      "velocity": {
+        "linear": -0.008763427846133709,
+        "rotational": 0
+      },
+      "details": {
+        "chargingDuration_s": 0.04997462406754494,
+        "finalCharge_mV": 46573.43359375,
+        "initialCharge_mV": 46597.16015625
+      },
+      "caseHandlingPosition": {
+        "extension_mm": 0,
+        "lift_mm": 0
+      }
+    }
+  },
+  {
+    "source": "sDiagnosticMessage",
+    "timestamp": 992391.96650225,
+    "data": {
+      "timestamp_s": 1764747043.138,
+      "guid": "00010001-00006842-0000692f-e7230002",
+      "botId": 26690,
+      "vin": "09D240726690",
+      "severity": "ERROR",
+      "swVersion": "3.138.0",
+      "cfgHash": "7d630fb418748097",
+      "hierarchy": {
+        "subSystem": "SY"
+      },
+      "event": "actionComplete",
+      "subEvent": "READ_LOCATION_ID",
+      "actions": [
+        1051857
+      ],
+      "actionGuids": [
+        "00010001-00006842-0000692f-e71f0002"
+      ],
+      "location": {
+        "level": 3,
+        "x": 1030.10205078125,
+        "y": -3.12323260307312,
+        "yaw": -1.5707963705062866
+      },
+      "velocity": {
+        "linear": -0.008231817744672298,
+        "rotational": 0
+      },
+      "details": {
+        "actionDuration": 3.44720458984375,
+        "actionEcode": 2611
+      },
+      "caseHandlingPosition": {
+        "extension_mm": 0,
+        "lift_mm": 0
+      }
+    }
+  },
+  {
+    "source": "sDiagnosticMessage",
+    "timestamp": 992393.36330075,
+    "data": {
+      "timestamp_s": 1764747044.537,
+      "guid": "00010001-00006842-0000692f-e7240000",
+      "botId": 26690,
+      "vin": "09D240726690",
+      "severity": "INFO",
+      "swVersion": "3.138.0",
+      "cfgHash": "7d630fb418748097",
+      "hierarchy": {
+        "subSystem": "PW"
+      },
+      "event": "charger",
+      "subEvent": "chargingComplete",
+      "actions": [
+        1051858
+      ],
+      "actionGuids": [
+        "00010001-00006842-0000692f-e7230004"
+      ],
+      "location": {
+        "level": 3,
+        "x": 1030.10205078125,
+        "y": -3.072697401046753,
+        "yaw": -1.5707963705062866
+      },
+      "velocity": {
+        "linear": -0.001422703848220408,
+        "rotational": 0
+      },
+      "details": {
+        "chargingDuration_s": 1.350309133529663,
+        "finalCharge_mV": 46597.16015625,
+        "initialCharge_mV": 46620.8828125
+      },
+      "caseHandlingPosition": {
+        "extension_mm": 0,
+        "lift_mm": 0
+      }
+    }
+  },
+  {
+    "source": "sDiagnosticMessage",
+    "timestamp": 992393.965194375,
+    "data": {
+      "timestamp_s": 1764747045.637,
+      "guid": "00010001-00006842-0000692f-e7250001",
+      "botId": 26690,
+      "vin": "09D240726690",
+      "severity": "DEBUG",
+      "swVersion": "3.138.0",
+      "cfgHash": "7d630fb418748097",
+      "hierarchy": {
+        "subSystem": "SY"
+      },
+      "event": "logFileWritten",
+      "actions": [
+        1051858
+      ],
+      "actionGuids": [
+        "00010001-00006842-0000692f-e7230004"
+      ],
+      "location": {
+        "level": 3,
+        "x": 1030.10205078125,
+        "y": -3.163233995437622,
+        "yaw": -1.5707963705062866
+      },
+      "velocity": {
+        "linear": 0.18179668486118317,
+        "rotational": 0
+      },
+      "details": {
+        "logFilePath": "20251203/bot_26690/bot_26690_20251203_073039_UTC.ion",
+        "logVerbosity": "ML-MEDIUM/BT-LOW/CM-LOW/SF-LOW/VS-LOW/PW-LOW/CH-LOW/DR-LOW/LG-LOW/SY-LOW",
+        "timeToWriteLog_s": 5.460704803466797
+      },
+      "caseHandlingPosition": {
+        "extension_mm": 0,
+        "lift_mm": 0
+      }
+    }
+  },
+  {
+    "source": "sDiagnosticMessage",
+    "timestamp": 992395.0151431251,
+    "data": {
+      "timestamp_s": 1764747046.188,
+      "guid": "00010001-00006842-0000692f-e7260000",
+      "botId": 26690,
+      "vin": "09D240726690",
+      "severity": "INFO",
+      "swVersion": "3.138.0",
+      "cfgHash": "7d630fb418748097",
+      "hierarchy": {
+        "subSystem": "SF"
+      },
+      "event": "safetyStateChange",
+      "subEvent": "disabled",
+      "actions": [
+        1051858
+      ],
+      "actionGuids": [
+        "00010001-00006842-0000692f-e7230004"
+      ],
+      "location": {
+        "level": 3,
+        "x": 1030.10205078125,
+        "y": -3.2713472843170166,
+        "yaw": -1.5707963705062866
+      },
+      "velocity": {
+        "linear": -0.0017214722465723753,
+        "rotational": 0
+      },
+      "details": {
+        "OperationalState": "OPERATING",
+        "STOReason": "SR_NOT_LOCALIZED"
+      },
+      "caseHandlingPosition": {
+        "extension_mm": 0,
+        "lift_mm": 0
+      }
+    }
+  },
+  {
+    "source": "sDiagnosticMessage",
+    "timestamp": 992395.0237211251,
+    "data": {
+      "timestamp_s": 1764747046.188,
+      "guid": "00010001-00006842-0000692f-e7260002",
+      "botId": 26690,
+      "vin": "09D240726690",
+      "severity": "ERROR",
+      "swVersion": "3.138.0",
+      "cfgHash": "7d630fb418748097",
+      "hierarchy": {
+        "subSystem": "SY"
+      },
+      "event": "actionComplete",
+      "subEvent": "READ_LOCATION_ID",
+      "actions": [
+        1051858
+      ],
+      "actionGuids": [
+        "00010001-00006842-0000692f-e7230004"
+      ],
+      "location": {
+        "level": 3,
+        "x": 1030.10205078125,
+        "y": -3.2713472843170166,
+        "yaw": -1.5707963705062866
+      },
+      "details": {
+        "actionDuration": 2.4011309146881104,
+        "actionEcode": 1000
+      },
+      "caseHandlingPosition": {
+        "extension_mm": 0,
+        "lift_mm": 0
+      }
+    }
+  },
+  {
+    "source": "sDiagnosticMessage",
+    "timestamp": 992397.962790625,
+    "data": {
+      "timestamp_s": 1764747049.587,
+      "guid": "00010001-00006842-0000692f-e7290000",
+      "botId": 26690,
+      "vin": "09D240726690",
+      "severity": "ERROR",
+      "swVersion": "3.138.0",
+      "cfgHash": "7d630fb418748097",
+      "hierarchy": {
+        "subSystem": "PW"
+      },
+      "event": "charger",
+      "subEvent": "notCharging",
+      "actions": [
+        1051858
+      ],
+      "actionGuids": [
+        "00010001-00006842-0000692f-e7230004"
+      ],
+      "location": {
+        "level": 3,
+        "x": 1030.10205078125,
+        "y": -3.2715394496917725,
+        "yaw": -1.5707963705062866
+      },
+      "velocity": {
+        "linear": -1.9661088117572945E-06,
+        "rotational": 0
+      },
+      "details": {
+        "finalCharge_mV": 46549.70703125
+      },
+      "caseHandlingPosition": {
+        "extension_mm": 0,
+        "lift_mm": 0
+      }
+    }
+  }
+]

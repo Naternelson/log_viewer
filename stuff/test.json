@@ -1,0 +1,1089 @@
+{
+  "gBotVoltage": [
+    {
+      "source": "sBotVoltage",
+      "timestamp": 382.87360025000004,
+      "data": {
+        "battery_mV": 43844
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 383.37360612500004,
+      "data": {
+        "battery_mV": 43797
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 383.87353662500004,
+      "data": {
+        "battery_mV": 43797
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 384.37357587500003,
+      "data": {
+        "battery_mV": 43821
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 384.87363475,
+      "data": {
+        "battery_mV": 43797
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 385.37354725,
+      "data": {
+        "battery_mV": 43773
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 385.87362812500004,
+      "data": {
+        "battery_mV": 43797
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 386.37366037500004,
+      "data": {
+        "battery_mV": 43797
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 386.873707625,
+      "data": {
+        "battery_mV": 43844
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 387.373715875,
+      "data": {
+        "battery_mV": 43797
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 387.87359200000003,
+      "data": {
+        "battery_mV": 43773
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 388.373597625,
+      "data": {
+        "battery_mV": 43773
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 388.87368287500004,
+      "data": {
+        "battery_mV": 43750
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 389.37360425,
+      "data": {
+        "battery_mV": 43726
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 389.873581,
+      "data": {
+        "battery_mV": 43750
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 390.373647875,
+      "data": {
+        "battery_mV": 43750
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 390.87361125,
+      "data": {
+        "battery_mV": 43750
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 391.37359637500003,
+      "data": {
+        "battery_mV": 43726
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 391.87356062500004,
+      "data": {
+        "battery_mV": 43726
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 392.37392375,
+      "data": {
+        "battery_mV": 43702
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 392.87367425,
+      "data": {
+        "battery_mV": 43726
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 393.37396712500004,
+      "data": {
+        "battery_mV": 43702
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 393.87360675,
+      "data": {
+        "battery_mV": 43702
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 394.373577875,
+      "data": {
+        "battery_mV": 43678
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 394.87357825000004,
+      "data": {
+        "battery_mV": 43678
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 395.37368125,
+      "data": {
+        "battery_mV": 43702
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 395.87355762500005,
+      "data": {
+        "battery_mV": 43678
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 396.37361975000005,
+      "data": {
+        "battery_mV": 43678
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 396.87363075,
+      "data": {
+        "battery_mV": 43678
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 397.37384675000004,
+      "data": {
+        "battery_mV": 43655
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 397.873745375,
+      "data": {
+        "battery_mV": 43655
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 398.37360062500005,
+      "data": {
+        "battery_mV": 43726
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 398.873883625,
+      "data": {
+        "battery_mV": 43655
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 399.37454237500003,
+      "data": {
+        "battery_mV": 43631
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 399.87393537500003,
+      "data": {
+        "battery_mV": 43607
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 400.37381400000004,
+      "data": {
+        "battery_mV": 43631
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 400.873581875,
+      "data": {
+        "battery_mV": 43631
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 401.3736185,
+      "data": {
+        "battery_mV": 43631
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 401.87531925,
+      "data": {
+        "battery_mV": 43678
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 402.37367462500004,
+      "data": {
+        "battery_mV": 43607
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 402.87361675000005,
+      "data": {
+        "battery_mV": 43607
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 403.37373325000004,
+      "data": {
+        "battery_mV": 43584
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 403.873621375,
+      "data": {
+        "battery_mV": 43631
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 404.373628875,
+      "data": {
+        "battery_mV": 43560
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 404.873599875,
+      "data": {
+        "battery_mV": 43607
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 405.37357175000005,
+      "data": {
+        "battery_mV": 43584
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 405.873662625,
+      "data": {
+        "battery_mV": 43631
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 406.37384425000005,
+      "data": {
+        "battery_mV": 43584
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 406.873587375,
+      "data": {
+        "battery_mV": 43560
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 407.373566125,
+      "data": {
+        "battery_mV": 43560
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 407.87353925,
+      "data": {
+        "battery_mV": 43560
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 408.37371037500003,
+      "data": {
+        "battery_mV": 43560
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 408.87355125000005,
+      "data": {
+        "battery_mV": 43536
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 409.37356150000005,
+      "data": {
+        "battery_mV": 43560
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 409.87358937500005,
+      "data": {
+        "battery_mV": 43512
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 410.373609375,
+      "data": {
+        "battery_mV": 43512
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 410.8736045,
+      "data": {
+        "battery_mV": 43512
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 411.37358262500004,
+      "data": {
+        "battery_mV": 43512
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 411.87360225000003,
+      "data": {
+        "battery_mV": 43536
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 412.37374787500005,
+      "data": {
+        "battery_mV": 43489
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 412.873608375,
+      "data": {
+        "battery_mV": 43489
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 413.37362087500003,
+      "data": {
+        "battery_mV": 43489
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 413.87359525000005,
+      "data": {
+        "battery_mV": 43465
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 414.37356062500004,
+      "data": {
+        "battery_mV": 43465
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 414.873641625,
+      "data": {
+        "battery_mV": 43489
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 415.37358625,
+      "data": {
+        "battery_mV": 43465
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 415.873607875,
+      "data": {
+        "battery_mV": 43417
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 416.37404275,
+      "data": {
+        "battery_mV": 43536
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 416.87435637500005,
+      "data": {
+        "battery_mV": 43441
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 417.37361387500005,
+      "data": {
+        "battery_mV": 43417
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 417.87364325000004,
+      "data": {
+        "battery_mV": 43417
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 418.373642,
+      "data": {
+        "battery_mV": 43417
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 418.87480400000004,
+      "data": {
+        "battery_mV": 43417
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 419.3742925,
+      "data": {
+        "battery_mV": 43394
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 419.87373175000005,
+      "data": {
+        "battery_mV": 43417
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 420.38299925,
+      "data": {
+        "battery_mV": 43370
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 420.87470037500003,
+      "data": {
+        "battery_mV": 43441
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 421.37461462500005,
+      "data": {
+        "battery_mV": 43441
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 421.87633300000005,
+      "data": {
+        "battery_mV": 43441
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 422.37384775000004,
+      "data": {
+        "battery_mV": 43417
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 422.874709875,
+      "data": {
+        "battery_mV": 43417
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 423.37383150000005,
+      "data": {
+        "battery_mV": 43394
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 423.87477912500003,
+      "data": {
+        "battery_mV": 43370
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 424.374249125,
+      "data": {
+        "battery_mV": 43394
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 424.874092125,
+      "data": {
+        "battery_mV": 43370
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 425.374645375,
+      "data": {
+        "battery_mV": 43346
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 425.87458425000005,
+      "data": {
+        "battery_mV": 43180
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 426.374862375,
+      "data": {
+        "battery_mV": 43346
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 426.873670875,
+      "data": {
+        "battery_mV": 43156
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 427.374074875,
+      "data": {
+        "battery_mV": 43394
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 427.87471825,
+      "data": {
+        "battery_mV": 43156
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 428.374512125,
+      "data": {
+        "battery_mV": 43346
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 428.87406050000004,
+      "data": {
+        "battery_mV": 43346
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 429.37400962500004,
+      "data": {
+        "battery_mV": 43370
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 429.87374100000005,
+      "data": {
+        "battery_mV": 43323
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 430.37440537500004,
+      "data": {
+        "battery_mV": 43299
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 430.87492387500004,
+      "data": {
+        "battery_mV": 43299
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 431.37416875,
+      "data": {
+        "battery_mV": 43323
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 431.8744305,
+      "data": {
+        "battery_mV": 43299
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 432.37405362500004,
+      "data": {
+        "battery_mV": 43299
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 432.874056375,
+      "data": {
+        "battery_mV": 43370
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 433.37451775000005,
+      "data": {
+        "battery_mV": 43275
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 433.87392412500003,
+      "data": {
+        "battery_mV": 43275
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 434.37380925,
+      "data": {
+        "battery_mV": 43228
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 434.87472225000005,
+      "data": {
+        "battery_mV": 43228
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 435.374143875,
+      "data": {
+        "battery_mV": 43275
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 435.87434562500005,
+      "data": {
+        "battery_mV": 43251
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 436.373669375,
+      "data": {
+        "battery_mV": 43228
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 436.87361250000004,
+      "data": {
+        "battery_mV": 43228
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 437.373989375,
+      "data": {
+        "battery_mV": 43204
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 437.87419025,
+      "data": {
+        "battery_mV": 43204
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 438.37485150000003,
+      "data": {
+        "battery_mV": 43180
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 438.873726125,
+      "data": {
+        "battery_mV": 43156
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 439.375818625,
+      "data": {
+        "battery_mV": 43133
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 439.873787375,
+      "data": {
+        "battery_mV": 43109
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 440.37367325,
+      "data": {
+        "battery_mV": 43109
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 440.87446225,
+      "data": {
+        "battery_mV": 43109
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 441.373785875,
+      "data": {
+        "battery_mV": 43062
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 441.87375862500005,
+      "data": {
+        "battery_mV": 43038
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 442.37408000000005,
+      "data": {
+        "battery_mV": 43038
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 442.87362950000005,
+      "data": {
+        "battery_mV": 42943
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 443.37396962500003,
+      "data": {
+        "battery_mV": 42919
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 443.87412500000005,
+      "data": {
+        "battery_mV": 42919
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 444.3744275,
+      "data": {
+        "battery_mV": 42919
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 444.87465775000004,
+      "data": {
+        "battery_mV": 42895
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 445.37545675,
+      "data": {
+        "battery_mV": 42895
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 445.87431325,
+      "data": {
+        "battery_mV": 42895
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 446.37488175000004,
+      "data": {
+        "battery_mV": 42967
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 446.87409525000004,
+      "data": {
+        "battery_mV": 42895
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 447.373692,
+      "data": {
+        "battery_mV": 42895
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 447.874542125,
+      "data": {
+        "battery_mV": 42848
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 448.373644875,
+      "data": {
+        "battery_mV": 42872
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 448.87410275,
+      "data": {
+        "battery_mV": 42872
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 449.373716375,
+      "data": {
+        "battery_mV": 43014
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 449.87385662500003,
+      "data": {
+        "battery_mV": 43062
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 450.37382762500005,
+      "data": {
+        "battery_mV": 42943
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 450.873688875,
+      "data": {
+        "battery_mV": 42919
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 451.3742955,
+      "data": {
+        "battery_mV": 42895
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 451.87481662500005,
+      "data": {
+        "battery_mV": 42919
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 452.37395387500004,
+      "data": {
+        "battery_mV": 42919
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 452.87423612500004,
+      "data": {
+        "battery_mV": 42895
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 453.374085625,
+      "data": {
+        "battery_mV": 42895
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 453.87451825000005,
+      "data": {
+        "battery_mV": 43584
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 454.37382087500004,
+      "data": {
+        "battery_mV": 43109
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 454.87514675000006,
+      "data": {
+        "battery_mV": 42990
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 455.3742935,
+      "data": {
+        "battery_mV": 42895
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 455.87507825,
+      "data": {
+        "battery_mV": 43014
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 456.37506925,
+      "data": {
+        "battery_mV": 42990
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 456.87526237500003,
+      "data": {
+        "battery_mV": 42990
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 457.37490225000005,
+      "data": {
+        "battery_mV": 42967
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 457.87435987500004,
+      "data": {
+        "battery_mV": 42919
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 458.375630375,
+      "data": {
+        "battery_mV": 42872
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 458.87908600000003,
+      "data": {
+        "battery_mV": 42777
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 459.37507500000004,
+      "data": {
+        "battery_mV": 42872
+      }
+    },
+    {
+      "source": "sBotVoltage",
+      "timestamp": 459.87453475,
+      "data": {
+        "battery_mV": 42824
+      }
+    }
+  ]
+}
